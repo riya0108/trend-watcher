@@ -51,3 +51,5 @@ delete lines (entries older than 7 days simply stop blocking).
 2026-11-25 PM — Delhi HC declines to reopen Kartarpur Corridor — 18 months shut since Pahalgam attack, court calls it a policy call, hopes govt reviews pending plea
 2026-11-26 PM — Flipkart CEO Kalyan Krishnamurthy steps down after 11 years — Walmart's IPO stays on hold, unnamed-source reports of a timeline/liquidity rift, interim successor named
 2026-11-27 PM — Tata Trusts sues to block Tata Sons board meeting — Bombay HC injunction bid against Chandrasekaran's Sept 17 reappointment, hearing began today, Nov 30 board meeting at stake
+2026-11-30 PM — India Q2 FY27 GDP grows 7.9%, beats every forecast — industry +9.6% vs farm +1.2%, nominal (12.5%) vs real (7.9%) gap questioned
+2026-11-30 PM — RBI Dec 2-4 MPC rate call: 25bps vs 50bps split — today's GDP surprise cited by forecasters revising up to 50bps, CPI already breached 6% ceiling in Oct
