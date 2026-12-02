@@ -55,3 +55,4 @@ delete lines (entries older than 7 days simply stop blocking).
 2026-11-30 PM — RBI Dec 2-4 MPC rate call: 25bps vs 50bps split — today's GDP surprise cited by forecasters revising up to 50bps, CPI already breached 6% ceiling in Oct
 2026-12-01 PM — Bhuvan Bam booked under BNS 296 after viral Parul University set — NCW gives Gujarat Police 7-day deadline, probe said to go beyond Bam, no statement from him yet
 2026-12-02 AM — Delimitation + women's-reservation package clears Lok Sabha, Rajya Sabha votes today — revised 50%-uniform-seat-hike formula (south's % share frozen to 2051) after April's version failed; DMK/Congress call it a power grab regardless
+2026-12-02 PM — IDBI Bank's ₹52,878cr Fairfax sale triggers nationwide bank-union strike — AIBEA/AIBOA/BEFI solidarity strike Dec 3, deal priced at ₹81/share after an earlier round failed below the ₹94.42 reserve price, FM calls it "strategic restructuring" not disinvestment
