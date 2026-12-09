@@ -57,3 +57,5 @@ delete lines (entries older than 7 days simply stop blocking).
 2026-12-02 AM — Delimitation + women's-reservation package clears Lok Sabha, Rajya Sabha votes today — revised 50%-uniform-seat-hike formula (south's % share frozen to 2051) after April's version failed; DMK/Congress call it a power grab regardless
 2026-12-02 PM — IDBI Bank's ₹52,878cr Fairfax sale triggers nationwide bank-union strike — AIBEA/AIBOA/BEFI solidarity strike Dec 3, deal priced at ₹81/share after an earlier round failed below the ₹94.42 reserve price, FM calls it "strategic restructuring" not disinvestment
 2026-12-03 AM — Delhi AQI: official vs. independent reading gap — CPCB's own index vs. private trackers diverge sharply on same mornings under GRAP-II; reframed as a public-trust-in-data story, not just "air is bad"
+2026-12-09 AM — RBI 50bps hike meets tonight's Fed decision — Dec 4 hike bigger than consensus expected, Bank Nifty rallied anyway, Fed's FOMC call due ~12:30am IST Dec 10
+2026-12-09 AM — SC hears INDIA bloc's SIR voter-roll challenge — Rahul Gandhi-led plea on alleged mass voter deletions, Court asked EC to respond, hearing listed for today
