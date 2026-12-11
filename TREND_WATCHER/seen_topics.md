@@ -59,3 +59,4 @@ delete lines (entries older than 7 days simply stop blocking).
 2026-12-03 AM — Delhi AQI: official vs. independent reading gap — CPCB's own index vs. private trackers diverge sharply on same mornings under GRAP-II; reframed as a public-trust-in-data story, not just "air is bad"
 2026-12-09 AM — RBI 50bps hike meets tonight's Fed decision — Dec 4 hike bigger than consensus expected, Bank Nifty rallied anyway, Fed's FOMC call due ~12:30am IST Dec 10
 2026-12-09 AM — SC hears INDIA bloc's SIR voter-roll challenge — Rahul Gandhi-led plea on alleged mass voter deletions, Court asked EC to respond, hearing listed for today
+2026-12-11 AM — Tata Sons' RBI listing-roadmap deadline hits today — board-approved listing plan vs. Tata Trusts' (66% holder) Bombay HC opposition, CIC-registration surrender rejected by RBI
