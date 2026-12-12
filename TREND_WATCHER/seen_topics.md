@@ -60,3 +60,4 @@ delete lines (entries older than 7 days simply stop blocking).
 2026-12-09 AM — RBI 50bps hike meets tonight's Fed decision — Dec 4 hike bigger than consensus expected, Bank Nifty rallied anyway, Fed's FOMC call due ~12:30am IST Dec 10
 2026-12-09 AM — SC hears INDIA bloc's SIR voter-roll challenge — Rahul Gandhi-led plea on alleged mass voter deletions, Court asked EC to respond, hearing listed for today
 2026-12-11 AM — Tata Sons' RBI listing-roadmap deadline hits today — board-approved listing plan vs. Tata Trusts' (66% holder) Bombay HC opposition, CIC-registration surrender rejected by RBI
+2026-12-12 AM — India-EU FTA clears EU Council, signing set for Modi's Dec 16-17 Brussels visit — dairy/farm protection vs. auto/pharma/textile export gains, decade of stalled talks finally concluding
