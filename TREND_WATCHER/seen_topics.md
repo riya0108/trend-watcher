@@ -63,3 +63,4 @@ delete lines (entries older than 7 days simply stop blocking).
 2026-12-12 AM — India-EU FTA clears EU Council, signing set for Modi's Dec 16-17 Brussels visit — dairy/farm protection vs. auto/pharma/textile export gains, decade of stalled talks finally concluding
 2026-12-13 PM — Delhi Police NBFC cyber-fraud bust, 41 arrested incl. 2 bank managers — ₹84cr via 60,000+ mule accounts, system-worked vs. systemic-failure framing
 2026-12-13 PM — SC special 3-judge bench for Umar Khalid/Sharjeel Imam bail pleas (Delhi riots case) — Dec 16 hearing, Court flags conflict in its own UAPA-bail precedent, 6 years pre-trial custody
+2026-12-14 PM — India-US trade deal "very close" at G20 Miami — Trump's claim after Modi banks Canada+EU wins first, vs. unresolved farm-market-access fight and the Feb 2026 deal's SCOTUS strikedown history
