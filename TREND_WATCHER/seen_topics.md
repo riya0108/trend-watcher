@@ -66,3 +66,4 @@ delete lines (entries older than 7 days simply stop blocking).
 2026-12-14 PM — India-US trade deal "very close" at G20 Miami — Trump's claim after Modi banks Canada+EU wins first, vs. unresolved farm-market-access fight and the Feb 2026 deal's SCOTUS strikedown history
 2026-12-17 PM — West Bengal Chinakuri mine blast toll hits 33 — officials arrested for negligence, owner still free, cause unconfirmed
 2026-12-17 PM — Odisha Simulia hooch deaths, NHRC suo motu notice — toll from 7 to ~40-43 in two weeks, 838 arrests, state given 2 weeks to report
+2026-12-21 AM — Parliament Winter Session opens, GST bills get the floor, opposition's asks don't — 3 GST amendment bills + Corporate Laws Bill day one, no debate date for SIR/price rise/mine deaths
