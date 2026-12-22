@@ -67,3 +67,5 @@ delete lines (entries older than 7 days simply stop blocking).
 2026-12-17 PM — West Bengal Chinakuri mine blast toll hits 33 — officials arrested for negligence, owner still free, cause unconfirmed
 2026-12-17 PM — Odisha Simulia hooch deaths, NHRC suo motu notice — toll from 7 to ~40-43 in two weeks, 838 arrests, state given 2 weeks to report
 2026-12-21 AM — Parliament Winter Session opens, GST bills get the floor, opposition's asks don't — 3 GST amendment bills + Corporate Laws Bill day one, no debate date for SIR/price rise/mine deaths
+2026-12-22 AM — SpiceJet's vanishing act — market share ~15%→~1%, flights suspended/extended Dec 5-17, govt opens passenger-refund cell, pilots' union flags safety
+2026-12-22 AM — Rupee's quiet slide — Axis Bank forecasts ₹100/$ by Dec 2027 even as Dec dollar-index strength caps a partial recovery
