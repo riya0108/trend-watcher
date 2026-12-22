@@ -69,3 +69,4 @@ delete lines (entries older than 7 days simply stop blocking).
 2026-12-21 AM — Parliament Winter Session opens, GST bills get the floor, opposition's asks don't — 3 GST amendment bills + Corporate Laws Bill day one, no debate date for SIR/price rise/mine deaths
 2026-12-22 AM — SpiceJet's vanishing act — market share ~15%→~1%, flights suspended/extended Dec 5-17, govt opens passenger-refund cell, pilots' union flags safety
 2026-12-22 AM — Rupee's quiet slide — Axis Bank forecasts ₹100/$ by Dec 2027 even as Dec dollar-index strength caps a partial recovery
+2026-12-22 PM — SEBI board meeting (FPI disclosure rollback + SME IPO threshold cut) — Dec 22 board agenda would undo the 2023 post-opacity-scandal FPI disclosure rule and cut SME IPO minimum ticket size ₹2L→₹1L; outcome unconfirmed at scan time
