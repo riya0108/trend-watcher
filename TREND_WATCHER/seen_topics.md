@@ -71,3 +71,5 @@ delete lines (entries older than 7 days simply stop blocking).
 2026-12-22 AM — Rupee's quiet slide — Axis Bank forecasts ₹100/$ by Dec 2027 even as Dec dollar-index strength caps a partial recovery
 2026-12-22 PM — SEBI board meeting (FPI disclosure rollback + SME IPO threshold cut) — Dec 22 board agenda would undo the 2023 post-opacity-scandal FPI disclosure rule and cut SME IPO minimum ticket size ₹2L→₹1L; outcome unconfirmed at scan time
 2026-12-23 PM — Sagar Defence Engineering IPO fund-manager personal stakes — 32 individuals across 8 AMCs (Kotak, ICICI Pru, Tata MF) held personal pre-IPO stakes per RHP; IPO closes Dec 24, SEBI silent so far
+2026-12-29 AM — Nine Indian banks hit by cyber incidents in 14 days — Kotak Mahindra, BoM, Punjab & Sind, Indian Bank, CSB, BoI, SBI Life, Axis (latest, Dec 27) all say "no material impact"; RBI's "robust guidelines" framing vs. the sheer frequency
+2026-12-29 AM — Gold crosses ₹1.40 lakh/10g on MCX — fresh record high on safe-haven/Fed-2026-rate-cut bets, set against this agent's own Nov 9 finding that jewellery buying volumes fell ~20% YoY even as headline value hit records
